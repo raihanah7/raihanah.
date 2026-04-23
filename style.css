@@ -67,6 +67,17 @@ p {
     color: #fff7fa;
 }
 
+.section-box,
+.game-box {
+    background: rgba(255, 192, 203, 0.12);
+    padding: 22px;
+    border-radius: 20px;
+    margin-top: 25px;
+    border: 1px solid rgba(255, 228, 236, 0.28);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+}
+
 .cards {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -107,14 +118,39 @@ p {
     background: rgba(255, 131, 181, 0.95);
 }
 
-.section-box {
-    background: rgba(255, 192, 203, 0.12);
-    padding: 22px;
-    border-radius: 20px;
-    margin-top: 25px;
-    border: 1px solid rgba(255, 228, 236, 0.28);
-    backdrop-filter: blur(8px);
-    -webkit-backdrop-filter: blur(8px);
+.page-title {
+    font-size: 28px;
+    color: #ffbfd4;
+    margin-bottom: 18px;
+}
+
+.game-box p {
+    line-height: 1.9;
+    color: #fff7fa;
+    margin-bottom: 18px;
+}
+
+.photo-wrap {
+    text-align: center;
+    margin-top: 18px;
+}
+
+.photo-deco {
+    font-size: 20px;
+    color: #ffe4ee;
+    margin: 8px 0;
+}
+
+.page-photo {
+    width: 100%;
+    max-width: 430px;
+    border-radius: 18px;
+    display: block;
+    margin: 0 auto;
+}
+
+.small-photo {
+    max-width: 380px;
 }
 
 .footer {
